@@ -1,7 +1,7 @@
 {
   "name": "@rnr-forms/core",
   "description": "Universal Forms library",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "clean": "rm -rf node_modules"
   },
